@@ -20,16 +20,6 @@ set_bg /etc/ccs/wall.svg
 echo "Configuring SIP extentions..."
 sleep 1
 /etc/ccs/sipconfig.sh
-#echo "Configuring Firefox"
-#mkdir -p /etc/firefox/policies
-#cp /etc/ccs/firefox/policies/* /etc/firefox/policies
-#cp /etc/ccs/homefirefox/firefox/j1pg8r1a.default-esr/prefs.js /home/spot/.mozilla/firefox/j1pg8r1a.default-esr/prefs.js
-#cp /etc/ccs/homefirefox/firefox/j1pg8r1a.default-esr/logins* /home/spot/.mozilla/firefox/j1pg8r1a.default-esr/
-#
-#echo 'export no_proxy="localhost,127.0.0.1,192.168.0.0/16,.customercaresolutions.local,ag,ag.customercaresolutions.local,dc,dco"' >> /home/spot/.bashrc 
-#echo 'export NO_PROXY=$no_proxy' >> /home/spot/.bashrc
-#echo 'export no_proxy="localhost,127.0.0.1,192.168.0.0/16,.customercaresolutions.local,ag,ag.customercaresolutions.local,dc,dco"' >> /home/spot/.bash_profile
-#echo 'export NO_PROXY=$no_proxy' >> /home/spot/.bash_profile
 # init spothome
 cd -
 run-as-spot ls

@@ -35,10 +35,10 @@
 <!-- <Option>aerosnap</Option> -->
 </Group>
 
-<!-- Start Firefox maximized, to save vertical space -->
+<!-- Start Chromium maximized, to save vertical space -->
 <Group>
-    <Name>Navigator</Name>
-    <Name>Firefox</Name>
+    <Class>chromium</Class>
+    <Class>Chromium</Class>
     <Option>maximized</Option>
 </Group>
 
