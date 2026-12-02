@@ -181,7 +181,6 @@ no|gcc|gcc|exe>dev,dev,doc>dev,nls>dev||deps:yes
 yes|groff|groff-base|exe,dev,doc,nls||deps:yes
 yes|wireplumber|wireplumber|exe,dev,doc,nls||deps:yes
 yes|linphone-desktop|linphone-desktop|exe,dev,doc,nls||deps:yes
-#yes|firefox-esr|firefox-esr,firefox-esr-l10n-all|exe,dev,doc,nls||deps:yes
 yes|chromium-browser|chromium|exe,dev,doc,nls||deps:yes
 yes|make|make|exe>dev,dev,doc>dev,nls>dev||deps:yes
 yes|patch|patch|exe>dev,dev,doc>dev,nls>dev||deps:yes
@@ -306,7 +305,7 @@ no|openssh-client|openssh-client|exe,dev,doc,nls||deps:yes
 yes|guvcview|guvcview|exe,dev,doc,nls||deps:yes
 no|htop|htop|exe,dev>null,doc,nls||deps:yes
 no|isomaster|isomaster|exe,dev,doc,nls||deps:yes
-yes|libdbus-glib|libdbus-glib-1-2|exe,dev,doc,nls||deps:yes #dependency of firefox_esr portable
+yes|libdbus-glib|libdbus-glib-1-2|exe,dev,doc,nls||deps:yes
 yes|ListDD||exe,dev,doc,nls
 yes|mhwaveedit|mhwaveedit|exe,dev>null,doc,nls||deps:yes
 yes|mpv|mpv|exe,dev,doc,nls||deps:yes
